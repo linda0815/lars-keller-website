@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1, viewport-fit=cover" name="viewport"/>
+<title>Contact · Lars Keller Sailing</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&amp;display=swap" rel="stylesheet"/>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="top" id="site-nav">
+<div class="wrap bar">
+<a class="brand" href="index-en.html"><i></i><span>Lars Keller</span></a>
+<nav aria-label="Main navigation" class="main"><a href="index-en.html">Home</a><a href="ueber-mich-en.html">About me</a><a href="resultate-en.html">Results</a><a href="segeln-en.html">Sailing</a><a href="blog-en.html">Blog</a><a href="sponsoring-en.html">Sponsoring</a><a aria-current="true" href="kontakt-en.html">Contact</a></nav>
+<span class="langsw"><a href="kontakt.html" hreflang="de" lang="de">DE</a><a aria-current="true" href="#" lang="en">EN</a></span>
+<a class="pill" href="sponsoring-en.html">Become a sponsor ↗</a>
+</div>
+</header>
+<div id="kontakt">
+<div class="wrap contact">
+<div class="contact-grid">
+<div>
+<small>Contact</small>
+<h2>Bet on the right <span class="lime">wave.</span></h2>
+<p>Write to me if you’d like to become a sponsor or learn more about my journey. I’ll get back to you personally.</p>
+<figure class="k-photo"><img alt="Lars Keller in a red rain jacket on his parents’ boat on Lake Constance" height="1000" src="lars-bodrum.jpg" width="800"/><figcaption>On Lake Constance, on my parents’ boat</figcaption></figure>
+</div>
+<div class="mailbox">
+<small>Email</small>
+<code id="mail">kontakt@larskeller-sailing.ch</code>
+<button class="btn" id="copy" type="button">Copy address</button>
+<p class="nl" style="margin-top:22px">Instagram: <a href="https://www.instagram.com/larskeller_sailing/" rel="noopener" target="_blank">@larskeller_sailing ↗</a></p>
+<p class="nl" style="margin-top:22px">Newsletter, four times a year:</p>
+<a class="btn" href="mailto:kontakt@larskeller-sailing.ch?subject=Newsletter&amp;body=Hello%20Lars%2C%20I%20would%20like%20to%20receive%20your%20newsletter.%0A%0AName%3A%20">Sign up for the newsletter ↗</a>
+</div>
+</div>
+</div>
+</div>
+<footer class="foot">
+<div class="wrap"><span>© 2026 Lars Keller · Roggwil TG</span><span>ILCA 6 · Swiss Youth Team</span><a href="https://www.instagram.com/larskeller_sailing/" rel="noopener" target="_blank">Instagram @larskeller_sailing</a><a href="impressum-en.html">Legal notice</a><a href="datenschutz-en.html">Privacy</a></div>
+</footer>
+<script>(function(){var a=document.querySelector('nav.main a[aria-current]'),n=document.querySelector('nav.main');if(a&&n&&n.scrollWidth>n.clientWidth)n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.offsetWidth/2;})();</script><script>
+(function () {
+  var btn = document.getElementById('copy');
+  var mail = document.getElementById('mail');
+  btn.addEventListener('click', function () {
+    var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = 'Copy address'; }, 2000); };
+    var fallback = function () {
+      var r = document.createRange(); r.selectNodeContents(mail);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      btn.textContent = 'Selected, please copy';
+    };
+    try { navigator.clipboard.writeText(mail.textContent).then(done, fallback); } catch (e) { fallback(); }
+  });
+})();
+</script>
+</body>
+</html>

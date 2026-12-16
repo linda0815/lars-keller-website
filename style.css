@@ -545,3 +545,9 @@ p.insta { max-width: 46ch; margin-inline: auto; text-wrap: balance; }
 .legal p, .legal li { line-height: 1.65; color: var(--fg-2); margin: 0 0 12px; }
 .legal ul { margin: 0 0 14px; padding-left: 22px; }
 .legal a { color: var(--lime); }
+
+.langsw { display: inline-flex; gap: 2px; font-size: 13px; font-weight: 600; flex: none; }
+.langsw a { color: var(--fg-2); text-decoration: none; padding: 5px 8px; border-radius: 8px; }
+.langsw a:hover { color: var(--fg); }
+.langsw a[aria-current="true"] { color: var(--fg); background: rgba(255,255,255,.08); }
+@media (max-width: 760px) { header.top .bar { gap: 12px; } .langsw a { padding: 5px 6px; } }
