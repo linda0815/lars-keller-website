@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blog · Lars Keller Sailing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top" id="site-nav">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><i></i><span>Lars Keller</span></a>
+    <nav class="main" aria-label="Hauptnavigation"><a href="index.html">Start</a><a href="ueber-mich.html">Über mich</a><a href="resultate.html">Resultate</a><a href="segeln.html">Segeln</a><a href="blog.html" aria-current="true">Blog</a><a href="sponsoring.html">Sponsoring</a><a href="kontakt.html">Kontakt</a></nav>
+    <a class="pill" href="sponsoring.html">Sponsor werden &#8599;</a>
+  </div>
+</header>
+
+<main>
+  <section class="block" id="blog">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="t"><small>Blog</small><h2>Berichte aus dem Boot</h2></div>
+        <span class="ln"></span>
+        <span class="note">Regatten und Training</span>
+      </div>
+      <div class="posts" id="posts"></div>
+      <div class="empty" id="blog-empty">
+        <h3>Der erste Beitrag folgt</h3>
+        <p>Hier erscheinen meine Berichte von Regatten und aus dem Training. Wer nichts verpassen möchte, erhält sie auch im Newsletter, <a href="kontakt.html">mehr dazu unter Kontakt</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="reader" id="reader" hidden role="dialog" aria-modal="true" aria-labelledby="reader-title">
+  <div class="reader-in">
+    <a class="back" href="#blog">&#8592; Zurück zum Blog</a>
+    <article class="article" id="article">
+      <time id="reader-date"></time>
+      <h1 id="reader-title"></h1>
+      <div id="reader-cover"></div>
+      <div id="reader-body"></div>
+    </article>
+    <a class="back" href="#blog">&#8592; Zurück zum Blog</a>
+  </div>
+</div>
+  <footer class="foot">
+    <div class="wrap"><span>© 2026 Lars Keller · Roggwil TG</span><span>ILCA 6 · Swiss Youth Team</span><a href="https://www.instagram.com/larskeller_sailing/" target="_blank" rel="noopener">Instagram @larskeller_sailing</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></div>
+  </footer>
+<script>(function(){var a=document.querySelector('nav.main a[aria-current]'),n=document.querySelector('nav.main');if(a&&n&&n.scrollWidth>n.clientWidth)n.scrollLeft=a.offsetLeft-n.clientWidth/2+a.offsetWidth/2;})();</script><script>
+(function () {
+  /* Artikel: {slug:'kurzer-name', date:'2026-10-28', title:'...', teaser:'...', cover:{src:'img/x.jpg', alt:'...', credit:'...'} (optional), body:'<p>...</p>'} */
+  var POSTS = [
+ {
+  "slug": "quali-medulin",
+  "date": "2026-10-01",
+  "title": "Qualifiziert für die ISAF Youth Worlds",
+  "teaser": "Dritter von 76 beim Europacup in Medulin: Damit ist das Ticket für Vilamoura gelöst.",
+  "body": "<p>Nach einer erfolgreichen ersten Qualifikationsregatta in Riva del Garda diesen Frühling stand nun die zweite Qualifikationsregatta für die ISAF Youth Worlds an, der Europacup in Medulin (CRO). Ich ging mit einem komfortablen Vorsprung in die Regatta und wusste, dass ich «nur» einen soliden Top-10-Rang benötige, um die Qualifikation für mich zu entscheiden.</p><p>Am ersten Tag der Regatta hatte es leider zu wenig Wind, um zu segeln. Am zweiten und dritten Tag dafür umso mehr: Bei stabilen 16 Knoten konnten wir jeweils drei Läufe einfahren. Ich startete sehr konstant mit einem 5. Rang und zwei dritten. Am dritten Regattatag wusste ich, nun heisst es einfach konstant bleiben und kein unnötiges Risiko eingehen. Das gelang mir mit einem 3. Rang im ersten Rennen und einem Laufsieg im zweiten Rennen gut. Im letzten Rennen konnte ich mich trotz stark drehendem Wind mit einem 8. Rang ins Ziel segeln.</p><p>Nun stand ich mit 15 Punkten auf dem dritten Rang, zwei Punkte vom Sieg weg und gleichauf mit dem Zweit- und Viertplatzierten. Am letzten Tag hatten wir nicht mehr genügend Wind, weshalb die Regatta schon am Mittag des letzten Renntages beendet wurde.</p><p>Mit einem guten 3. Rang von 76 im internationalen Startfeld konnte ich mich dank des Vorsprungs aus der ersten Quali-Regatta, ohne gross ins Schwitzen zu kommen, als bester Schweizer ILCA-6-Segler für die ISAF Youth Worlds in Vilamoura (POR) im Dezember qualifizieren.</p><p><a href=\"https://www.racingrulesofsailing.org/documents/16011/event\" target=\"_blank\" rel=\"noopener\">Zu den Resultaten</a></p><p><img src=\"img/medulin-podest-ganz.jpg\" alt=\"Lars Keller mit Schweizer Flagge als Dritter auf dem Podest des EurILCA Europa Cup in Medulin\" loading=\"lazy\"></p>",
+  "cover": {
+   "src": "img/medulin-podest.jpg",
+   "alt": "Lars Keller mit Schweizer Flagge als Dritter auf dem Podest des EurILCA Europa Cup in Medulin"
+  }
+ },
+ {
+  "slug": "youth-wm-aarhus",
+  "date": "2026-08-14",
+  "title": "Youth-WM in Aarhus: 18. Platz",
+  "teaser": "Fünf starke Tage bei viel Wind und ein schwieriger Schluss.",
+  "cover": {
+   "src": "img/lars-aarhus2.jpg",
+   "alt": "Lars Keller beim Ausreiten an der Youth-WM in Aarhus",
+   "credit": "Foto: Peter Brøgger"
+  },
+  "body": "<p>Am 14. August startete die ILCA 6 Youth WM in Aarhus, Dänemark.</p><figure style=\"margin:0 0 1.4em\"><img src=\"img/lars-aarhus-land.jpg\" alt=\"Lars Keller an Land neben seinem ILCA 6 an der Youth-WM in Aarhus\" loading=\"lazy\"><figcaption class=\"mono\" style=\"font-size:11.5px;color:var(--fg-2);margin-top:8px\">An Land in Aarhus · Foto: Peter Brøgger</figcaption></figure><p>Der erste Tag lief nicht wie geplant und nur die Girls konnten ein Rennen bei Leichtwind beenden.</p><p>Die nächsten vier Tage liefen super: neun Läufe, alle bei 15–20 Knoten. Ich war sehr glücklich mit meiner Performance. Trotz ablandigem und sehr unberechenbarem Wind schaffte ich es, bis zum letzten Regattatag noch keinen einzigen schlechten Lauf zu segeln, obwohl zwei Tage davon in der Goldfleet waren, wo das Level um ein Vielfaches höher ist als im Qualifying.</p><p>Vor dem letzten Tag war ich 14., mit knappen Punkten bis zum 4. Platz. Das heisst, es war noch alles offen und es konnte sich alles ändern.</p><p>Der letzte Tag kam und ich fühlte mich ready, alles zu geben, mit dem Ziel, Top 10 der Welt zu werden. Der Tag lief leider nicht wie geplant. Das Wetter war anders als die letzten Tage: immer wieder Regen und dicke Wolken, die von der rechten Seite über den Race Course rollten, alles sehr unberechenbar. Ich hatte geniale Starts, aber irgendwie lag das Glück an diesem Tag nicht auf meiner Seite. Nach drei schlechten Läufen beendete ich die WM als 18. overall.</p><p>Das war definitiv nicht mein Plan nach fünf perfekten Tagen, aber es ist trotzdem ein Resultat, auf das ich sehr stolz bin. Im Vorhinein war das Ziel Top 25, was ich souverän erreichen konnte. Nun schaue ich nach vorne auf den Europacup in Kroatien, um mich für die ISAF Youth Worlds zu qualifizieren.</p>"
+ },
+ {
+  "slug": "youth-em-thessaloniki",
+  "date": "2026-07-10",
+  "title": "Youth-EM in Thessaloniki: 29. Platz",
+  "teaser": "Ziel erreicht und zweitbester Schweizer, mit dem Gefühl, dass noch mehr drin war.",
+  "cover": {
+   "src": "img/lars-hiking.jpg",
+   "alt": "Lars Keller lehnt sich am Wind nach aussen",
+   "credit": "Foto: Maria Vogiatzopoulou"
+  },
+  "body": "<p>Am 10. Juli begann die ILCA 6 Youth Europameisterschaft in Thessaloniki. Zuerst standen drei Tage Qualifikationsserie auf dem Programm, bevor es für die letzten drei Tage in die Finalserie ging. Mein Ziel war klar: die Top 15 % beziehungsweise die Top 33 zu erreichen. Damit hätte ich einen grossen Schritt Richtung Youth Team für die nächste Saison gemacht.</p><p>Vor dem eigentlichen Regattastart fanden während zwei Tagen die Measurements statt. Dabei wurden unsere Rümpfe, Segel, Riggs, Schwerter, Ruder sowie sämtliche Systeme vermessen und kontrolliert.</p><p>Dann ging es endlich los. Am ersten Regattatag herrschten 8 Knoten Nordwestwind mit vielen Winddrehern. Der Tag verlief nicht wie geplant. Nach zwei schlechten Starts ging es hauptsächlich darum, sich durchs Feld nach vorne zu kämpfen, anstatt von Beginn an vorne mitzufahren. Mit einem 18. und einem 15. Platz in Fleets von je 55 Booten war das Resultat trotzdem noch ordentlich.</p><p>Auch der zweite Tag war von schwierigen Bedingungen geprägt. Die Resultate waren ähnlich und entsprachen nicht meinen Erwartungen.</p><p>Am dritten und letzten Qualifikationstag fiel die Entscheidung darüber, in welchem Fleet ich die Finalserie segeln würde. Das Ziel war ganz klar das Gold Fleet. Ich wusste: Heute muss es funktionieren. Geplant waren drei Läufe, also war noch alles möglich. Mit den Plätzen 3, 7 und 15 gelang mir genau das, was ich mir vorgenommen hatte. Ich qualifizierte mich für das Gold Fleet und hatte mit einem 27. Platz als Streicher eine solide Ausgangslage für die Finals.</p><p>Am vierten Regattatag begann die Finalserie. Die Bedingungen waren an allen drei Finaltagen ähnlich: Im ersten Lauf segelten wir bei einer aufbauenden Seabreeze mit 8–10 Knoten, im zweiten Lauf bei rund 16 Knoten aus Südwest, wobei der Wind tendenziell immer nach links drehte.</p><p>In den Finals gelangen mir immer wieder sehr gute Starts oder starke Upwinds. Trotzdem schaffte ich es nicht, einen Lauf komplett sauber durchzusegeln. Oft war ich an der ersten Luvtonne unter den ersten fünf Booten. Doch auf diesem extrem hohen Niveau kostet bereits der kleinste Fehler schnell zehn Plätze. Bis zum letzten Rennen war es deshalb ein ständiges Auf und Ab, gute Abschnitte wechselten sich mit weniger gelungenen Momenten ab. Es waren keine schlechten Läufe, aber ich wusste, dass ich nicht auf meinem höchsten Level segelte.</p><p>Am Ende belegte ich den 29. Platz von 215 Teilnehmern und wurde zweitbester Schweizer. Das Ziel ist erreicht, könnte man sagen. Trotzdem bleibt das Gefühl, dass noch mehr möglich gewesen wäre.</p><p>Zum Glück geht es bereits in drei Wochen nach Aarhus (DEN) an die ILCA 6 Youth World Championship. Dort möchte ich nochmals alles geben und vor allem auf meinem persönlichen höchsten Niveau segeln.</p><p><a href=\"https://2026-ilca6youth.eurilca-europeans.org/results/\" target=\"_blank\" rel=\"noopener\">Zu den Resultaten</a></p>"
+ },
+ {
+  "slug": "quali-riva",
+  "date": "2026-06-14",
+  "title": "Erste Quali in Riva del Garda: bester Schweizer",
+  "teaser": "Konstanz zahlt sich aus: 16. Rang und erster Schweizer nach einem spannenden letzten Lauf.",
+  "body": "<p>Letzte Woche war ich in Riva del Garda zur ersten von zwei Qualifikationsregatten für die ISAF Youth Worlds.</p><p>Bei den ISAF Youth Worlds dürfen pro Land jeweils der beste Junge und das beste Mädchen der pre-olympischen Segelklassen (ILCA 6, 29er, iQFOiL …) teilnehmen. Um mich zu qualifizieren, muss ich also in der Gesamtwertung der beiden Qualifikationsregatten erster Schweizer im ILCA 6 sein.</p><p>Die Regatta ging am Sonntag mit perfekten Bedingungen los. Wir konnten die zwei geplanten Läufe bei 15 Knoten Ora erfolgreich und ohne grosse Verzögerungen durchziehen. Im ersten Lauf wurde ich 7. und im zweiten 3. in der 65 ILCAs grossen Fleet. Super Start in die Regatta, jetzt hiess es, einfach so weitermachen.</p><p>Am zweiten Tag konnte ich gleich anknüpfen, mit einem 4. Rang im ersten Race. Aber es wäre ja zu schön, wenn einfach alles funktionieren würde. Im zweiten Lauf sah es wieder super aus bis zur ersten Downwind-Boje, wo ich eine kleine Blitzentscheidung falsch getroffen habe und vom 10. auf den 19. Platz zurückfiel. Nach den ersten zwei Tagen lag ich auf Platz 20, zehn Plätze hinter dem ersten Schweizer, aber zum Glück nur mit vier Punkten mehr.</p><p>Für die letzten zwei Tage hatten wir die Finals. Das heisst, die ersten 65 kommen in die Goldfleet und segeln nur noch gegen die anderen 64 Besten der Regatta. Nun kommt es auf jeden Punkt an, und das wusste ich.</p><p>Der erste Tag in der Goldfleet begann super. Wir hatten 12 Knoten drehenden Wind und bewölktes Wetter. Nun hiess es konservativ segeln: Ich darf keine grossen Zahlen segeln, sondern muss konstant bleiben. Das gelang mir im ersten Lauf mit einem 14. Platz, auch der zweite Lauf lief gut mit einem 20. Platz. Nun hatte ich 5 Plätze und 10 Punkte Vorsprung auf den zweiten Schweizer.</p><p>Es war alles ready für den vierten und letzten Regattatag. Ich konnte entspannt sein, da ich noch keinen besonders schlechten Lauf hatte und somit noch einen Streicher offen hatte. Im ersten Lauf war ich nach dem Start 5. und es sah alles perfekt aus, bis plötzlich der Wind unter dem Monte Tombea 12 Grad links drehte (üblicherweise dreht er um den Berg herum rechts, weil er um den Berg gebogen wird) und ich vom 5. auf den 30. Platz zurückfiel. Ich wusste, ich musste jetzt alles geben, um noch möglichst viele Boote aufzuholen. Das gelang mir im Verlauf des Rennens, schlussendlich wurde ich 21.</p><p>Als ich vor dem letzten Rennen zu Coach Lourdes kam, erzählte sie mir zum ersten Mal, wie die Resultate der anderen Schweizer aussahen. Zuvor wollte ich nichts wissen, um mich zu 100 % auf mich selbst fokussieren zu können.</p><p>«Lars, you are first Swiss with just two points to the next guy one place behind you.»</p><p>Ich wusste, jetzt ging es um alles. Mein grosser Vorteil war meine Konstanz. Ich hatte vor dem letzten Lauf einen 21. als Streicher (der schlechteste Lauf wird gestrichen und zählt nicht), meine Konkurrenz hingegen hatte einen 60. Somit war klar: Ich kann mir einen schlechten Lauf erlauben, er hingegen nicht. Im letzten Lauf hatte ich deshalb nur ein Ziel: meine Konkurrenz so weit nach hinten zu bringen wie möglich. Ich startete zwei Plätze über ihm und konnte ihn so nervös machen, dass sich der Rest von selbst erledigte. Ich beendete den Lauf als 30., meine Konkurrenz als 61. Somit war ich 16. von knapp zweihundert ILCAs, der nächste Schweizer wurde 30.</p><p>Ich bin sehr erleichtert über mein Resultat und darüber, dass sich das ganze Training über den Winter gelohnt hat. Nun heisst es voller Fokus auf den Sommer mit der EM in Thessaloniki und der WM in Aarhus. Im Herbst folgt dann der zweite Teil der ISAF-Youth-Worlds-Quali mit dem Europacup in Medulin, Kroatien, wo ich mit einem komfortablen Vorsprung starten darf.</p>"
+ }
+];
+  var months = ['Januar', 'Februar', 'März', 'April', 'Mai', 'Juni', 'Juli', 'August', 'September', 'Oktober', 'November', 'Dezember'];
+  var fmt = function (d) { var p = d.split('-'); return Number(p[2]) + '. ' + months.at(Number(p[1]) - 1) + ' ' + p[0]; };
+  var list = document.getElementById('posts'), empty = document.getElementById('blog-empty');
+  var reader = document.getElementById('reader');
+  POSTS.slice().sort(function (a, b) { return a.date < b.date ? 1 : -1; }).forEach(function (p) {
+    var a = document.createElement('a'); a.className = 'post'; a.href = '#artikel-' + p.slug;
+    var img = p.cover ? '<img src="' + p.cover.src + '" alt="' + p.cover.alt.replace(/"/g, '&quot;') + '" loading="lazy">' : '';
+    a.innerHTML = img + '<div class="pb"><time datetime="' + p.date + '">' + fmt(p.date) + '</time><h3></h3><p></p><span class="more">Lesen &#8594;</span></div>';
+    a.querySelector('h3').textContent = p.title; a.querySelector('p').textContent = p.teaser || '';
+    list.appendChild(a);
+  });
+  if (POSTS.length) empty.hidden = true;
+  var route = function () {
+    var m = /^#artikel-(.+)$/.exec(location.hash);
+    var post = m && POSTS.filter(function (p) { return p.slug === m[1]; })[0];
+    if (post) {
+      document.getElementById('reader-date').textContent = fmt(post.date);
+      document.getElementById('reader-title').textContent = post.title;
+      document.getElementById('reader-cover').innerHTML = post.cover ? '<figure style="margin:0"><img src="' + post.cover.src + '" alt="' + post.cover.alt.replace(/"/g, '&quot;') + '">' + (post.cover.credit ? '<figcaption>' + post.cover.credit + '</figcaption>' : '') + '</figure>' : '';
+      document.getElementById('reader-body').innerHTML = post.body;
+      reader.hidden = false; reader.scrollTop = 0; document.body.style.overflow = 'hidden';
+    } else {
+      reader.hidden = true; document.body.style.overflow = '';
+    }
+  };
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script>
+</body>
+</html>
